@@ -1,16 +1,32 @@
-## Hi there 👋
+## Olá, eu sou o Portogio 👋
 
-<!--
-**Portogio/Portogio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DBA + Analista de Dados em formação | Logística
 
-Here are some ideas to get you started:
+- Projetos com Objetivos e Resultados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏭 Trabalho há 11 anos em CD de rede de supermercado. Já trabalhei em todos os setores da logística: administrativo, expedição, distribuição e compras. Participei da implantação do WMS no CD.
+
+💼 **Experiência Profissional**
+
+11 anos em rede de supermercado, com foco em logística de CD:
+- 3 anos como assistente administrativo, com foco em projetos
+- 5 anos como analista administrativo em logística de rede
+- 3 anos como analista de compras de frios, atendendo 19 lojas
+
+🎓 Formação:
+- Cursando Banco de Dados - 3º período
+- Estatística na 【entity-UERJ¦canonical_name=UERJ】 - incompleto, base para análise de dados e raciocínio matemático. 
+
+🚀 Meu foco hoje está em:
+- Modelagem de dados
+- SQL, Oracle, Python, Streamlit, Excel e Business Intelligence.
+- Entregar projetos com finalidade, objetividade e resultado
+
+📍 Localização: Nova Iguaçu - RJ
+
+## Tech Skills
+- Oracle
+- SQL
+- Python
+- BI
+- Excel
