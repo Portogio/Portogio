@@ -15,7 +15,7 @@ DBA + Analista de Dados em formação | Logística
 
 🎓 Formação:
 - Cursando Banco de Dados - 3º período
-- Estatística na 【entity-UERJ¦canonical_name=UERJ】 - incompleto, base para análise de dados e raciocínio matemático. 
+- Estatística na UERJ - incompleto, base para análise de dados e raciocínio matemático. 
 
 🚀 Meu foco hoje está em:
 - Modelagem de dados
