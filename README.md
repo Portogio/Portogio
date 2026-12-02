@@ -2,7 +2,7 @@
 
 DBA + Analista de Dados em formação | Logística
 
-- Projetos com Objetivos e Resultados
+- Projetos com Objetividade e Resultado
 
 🏭 Trabalho há 11 anos em CD de rede de supermercado. Já trabalhei em todos os setores da logística: administrativo, expedição, distribuição e compras. Participei da implantação do WMS no CD.
 
